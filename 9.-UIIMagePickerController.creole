@@ -1,9 +1,11 @@
+`
 override func initialize() {
         super.initialize()
         guard let model = self.viewModel?.model as? MenuModel else { return }
         self.rx.title.onNext(model.title)
     }
-    
+`
+`    
     override func bindViewAndViewModel() {
         super.bindViewAndViewModel()
         guard let viewModel = self.viewModel as? ImagePickerViewModel else { return }
@@ -21,3 +23,4 @@ override func initialize() {
             }
             .bind(to: viewModel.rxImage) => disposeBag
     }
+`
